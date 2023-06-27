@@ -1,5 +1,65 @@
+from random import randint
+   
+CIPHER = {
+    'A': '⨀',
+    'B': '♦',
+    'C': '⊕',
+    'D': '♣',
+    'E': '⋄',
+    'F': '◊',
+    'G': '⌘',
+    'H': '♠',
+    'I': '♥',
+    'J': '❖',
+    'K': '✲',
+    'L': '✱',
+    'M': '☼',
+    'N': '◆',
+    'O': '♩',
+    'P': '♪',
+    'Q': '♬',
+    'R': '♭',
+    'S': '♨',
+    'T': '☢',
+    'U': '☣',
+    'V': '★',
+    'W': '☆',
+    'X': '✰',
+    'Y': '✪',
+    'Z': '♕'
+}
+
+DECIPHER = {
+    '⨀': 'A',
+    '♦': 'B',
+    '⊕': 'C',
+    '♣': 'D',
+    '⋄': 'E',
+    '◊': 'F',
+    '⌘': 'G',
+    '♠': 'H',
+    '♥': 'I',
+    '❖': 'J',
+    '✲': 'K',
+    '✱': 'L',
+    '☼': 'M',
+    '◆': 'N',
+    '♩': 'O',
+    '♪': 'P',
+    '♬': 'Q',
+    '♭': 'R',
+    '♨': 'S',
+    '☢': 'T',
+    '☣': 'U',
+    '★': 'V',
+    '☆': 'W',
+    '✰': 'X',
+    '✪': 'Y',
+    '♕': 'Z'
+}
+
 # NS function or smth
-class useless_functions:
+class national_service_validity:
     def __init__(self):
         self.name = input("Enter your name: ")
         self.gender = self.check_gender()
@@ -50,6 +110,3 @@ class useless_functions:
             print(f"{name}, you don't need to go NS")
         else:
             print(f"{name}, please enlist for NS or defer, because you're at enlistment age.")
-        
-test = useless_functions()
-test.main()
