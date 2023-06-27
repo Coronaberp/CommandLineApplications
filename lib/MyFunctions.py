@@ -43,7 +43,7 @@ class useless_functions:
             return False
         return True
     
-    def display_results(self):
+    def main(self):
         name = self.name
         result = self.ns_validation_function()
         if result is False:
@@ -52,4 +52,4 @@ class useless_functions:
             print(f"{name}, please enlist for NS or defer, because you're at enlistment age.")
         
 test = useless_functions()
-test.display_results()
+test.main()
