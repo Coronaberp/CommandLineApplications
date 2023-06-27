@@ -1,0 +1,21 @@
+Python Project Ideas Build Your Portfolio (Recommended)
+
+https://www.dataquest.io/blog/how-much-spent-amazon-data-analysis/
+https://thehelloworldprogram.com/python/python-game-rock-paper-scissors/
+https://coding-grace-guide.readthedocs.io/en/latest/guide/lessonplans/beginners-python-text-based-adventure.html
+https://djangocentral.com/creating-a-guessing-game-in-python/
+https://selftaught.blog/python-tutorial-build-hangman/
+https://www.edureka.co/blog/snake-game-with-pygame/
+https://www.101computing.net/random-password-generator/
+Create a code generator. This can that take text as input, replaces each letter with another letter, and outputs the “encoded” message.
+Build a countdown calculator. Write some code that can take two dates as input, and then calculate the amount of time between them. This will be a great way to familiarize yourself with Python’s datetime module.
+Write a sorting method. Given a list, can you write some code that sorts it alphabetically, or numerically? Yes, Python has this functionality built-in, but see if you can do it without using sort()!
+Build an interactive quiz. Which Avenger are you? Build a personality or recommendation quiz that asks users some questions, stores their answers, and then performs some kind of calculation to give the user a personalized result based on their answers
+Tic-Tac-Toe by Text. Build a Tic-Tac-Toe game that’s playable like a text adventure. Can you make it print a text-based representation of the board after each move?
+Make a temperature/measurement converter. Write a script that can convert Fahrenheit to Celcius and back, or inches to centimeters and back, etc. How far can you take it?
+Build a counter app. Take your first steps into the world of UI by building a very simple app that counts up by one each time a user clicks a button.
+Build a number-guessing game. Think of this as a bit like a text adventure, but with numbers. How far can you take it?
+Build an alarm clock. This is borderline beginner/intermediate, but it’s worth trying to build an alarm clock for yourself. Can you create different alarms? A snooze function?
+Anagram Game
+Countdown Timer
+Value Converter
